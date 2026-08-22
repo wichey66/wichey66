@@ -1,6 +1,6 @@
 # Hi, I'm Ruiheng Wu
 
-Computer Engineering student at **Virginia Tech** focused on embedded systems, hardware design, data acquisition, and signal analysis.
+I am a Computer Engineering student at **Virginia Tech** and an Undergraduate Research Assistant at the **BIOSS Laboratory**, focused on embedded systems, PCB design, hardware validation, and signal analysis.
 
 ## Engineering Focus
 
